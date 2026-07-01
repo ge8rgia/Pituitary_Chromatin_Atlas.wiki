@@ -1,12 +1,12 @@
 ## Step 1
---
+
 Start by creating a directory to store the genome data
 ```{bash}
 mkdir -p ~/genome
 ```
 
 ## Step 2
---
+
 Download any reference genome necessary. Within the scope of the current research project, mm10, rn6, and hg38 datasets are analysed. 
 
 The files necessary include: FASTA file, chromosome sizes file, and blacklisted bed regions. 
