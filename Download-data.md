@@ -53,7 +53,3 @@ grep -E '^chr([1-9]|1[0-9]|X|Y|M)[[:space:]]' hg38.chrom.sizes > hg38.chrom.subs
 ## hg38 Blacklist Regions (v2 - ENCODE accession ENCFF356LFX)
 wget https://www.encodeproject.org/files/ENCFF356LFX/@@download/ENCFF356LFX.bed.gz -O hg38_blacklist.bed.gz
 ```
-
-## Step 3
---
-
