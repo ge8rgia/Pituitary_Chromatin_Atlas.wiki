@@ -14,7 +14,7 @@ conda env create -f ChromBPNet_environment.yml
 conda activate ChromBPNet
 ```
 
-**For running the BPNet pipeline**, example workflow files are provided in `BPNet_pipeline', but these are written from the [bpnet-lite](https://github.com/jmschrei/bpnet-lite) repository, with no changes made, so it is recommended to refer to their tutorial in order to execute any BPNet model training. Nevertheless, an environment is provided for quick installation and function use:
+**For running the BPNet pipeline**, example workflow files are provided in `BPNet_pipeline`, but these are written from the [bpnet-lite](https://github.com/jmschrei/bpnet-lite) repository, with no changes made, so it is recommended to refer to their tutorial in order to execute any BPNet model training. Nevertheless, an environment is provided for quick installation and function use:
 
 ```{bash}
 # Create environment
