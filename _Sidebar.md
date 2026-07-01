@@ -4,3 +4,4 @@
 * [Preprocessing](Preprocessing)
   - [SplitTSV](SplitTSV)
   - [MergeCelltype](MergeCelltype)
+  - [MergeTotal](MergeTotal)
