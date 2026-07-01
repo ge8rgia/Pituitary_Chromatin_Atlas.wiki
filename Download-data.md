@@ -53,3 +53,21 @@ grep -E '^chr([1-9]|1[0-9]|X|Y|M)[[:space:]]' hg38.chrom.sizes > hg38.chrom.subs
 ## hg38 Blacklist Regions (v2 - ENCODE accession ENCFF356LFX)
 wget https://www.encodeproject.org/files/ENCFF356LFX/@@download/ENCFF356LFX.bed.gz -O hg38_blacklist.bed.gz
 ```
+
+## Step 3
+The final files needed for the ChromBPNet pipeline includes the fragment files to be used, and a peaks file. 
+
+Within this research:
+- Fragment files were provided from the Consensus Pituitary Atlas and shared within the CREATE HPC. 
+- An associated barcode/cell-type file was provided, mapping the fragments to which cell-type it was associated with according to the Cell Type Model described in [Kövér et al., 2026](https://www.biorxiv.org/content/10.1101/2025.10.28.685060v1)
+- The peaks files used were similarly provided and generated as described in [Kövér et al., 2026](https://www.biorxiv.org/content/10.1101/2025.10.28.685060v1). 
+
+If no peak file is provided, one can be computed using the following command:
+```{bash}
+macs2 callpeak -t fragment_file.tsv -f BED -g mm -p 0.01 --nomodel --shift -75 --extsize 150 --name fragment_file --outdir .
+```
+
+Fragment files and peak regions should be stored in a separate directory to the `~/genome` one previously generated.
+```{bash}
+mkdir -p ~/atac_seq_data
+```
