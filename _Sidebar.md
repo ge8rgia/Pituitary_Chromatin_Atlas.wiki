@@ -5,3 +5,4 @@
   - [SplitTSV](SplitTSV)
   - [MergeCelltype](MergeCelltype)
   - [MergeTotal](MergeTotal)
+  - [PreprocessPeaks](PreprocessPeaks)
