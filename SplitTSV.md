@@ -13,9 +13,9 @@ SplitTSV \
 Required arguments:
 sample_directory # Path prefix that stores all datasets containing fragment files (e.g., ~/atac_seq_data/mouse)
 output_directory # Path prefix to store all output split fragment files by dataset (e.g., ~/atac_seq_data/mouse_split)
-barcodes # Barcode file in .csv format. 
-           First column must include sample_id:barcode (e.g., GSM4594382:AAACGAAAGAACCCGA-1)
-           Seventh column must include the associated cell_type name (e.g., Somatotrophs)
+barcodes         # Barcode file in .csv format. 
+                   First column must include sample_id:barcode (e.g., GSM4594382:AAACGAAAGAACCCGA-1)
+                   Seventh column must include the associated cell_type name (e.g., Somatotrophs)
 ```
 There is also a `SplitTSV_trajectory` version of the function, which was adapted to split the neonatal mm10 fragment files by associated pseudotime trajectory rather than cell type. This function requires the exact same inputs, but requires a different function because the barcode file format provides sample_id:barcode in the second column and trajectory_id in the fourth column. 
 
