@@ -6,3 +6,4 @@
   - [MergeCelltype](MergeCelltype)
   - [MergeTotal](MergeTotal)
   - [PreprocessPeaks](PreprocessPeaks)
+* [Model Generation](Model-Generation)
