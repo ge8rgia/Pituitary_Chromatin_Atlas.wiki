@@ -10,3 +10,7 @@
   - [Tn5bias](Tn5bias)
   - [ChromBPNet](ChromBPNet)
 * [Data generation](Data-generation)
+  - [PredBW](PredBW)
+  - [MarginalFootprints](MarginalFootprints)
+  - [ContribsBW](ContribsBW)
+  - [TFModisco](TFModisco)
