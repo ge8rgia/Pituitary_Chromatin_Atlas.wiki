@@ -1,8 +1,9 @@
 To accurately eliminate the insertion bias of the Tn5 transposase enzyme, it is important to have a good bias model specific to the data and condition being explored. It is recommended to generate a separate bias model for each of the conditions being explored. This meant that within the scope of this research, the following models were generated:
 - Tn5 bias model for mm10 adult scATAC-seq
 - Tn5 bias model for mm10 neonatal scATAC-seq
-- Tn5 bias model for hg38 scATAC-seq
 - One Tn5 bias for each bulk cell line investigated (e.g., rn6 GH3, TaT1, At-T20, Lbt2)
+
+All bias models generated within this research are available on [HuggingFace](https://huggingface.co/ge8rgia). 
 
 Because the parameters are highly dependent on the condition and cell line of the model being explored, an iterative function was not created, and the `chrombpnet bias pipeline` was the function used, as described in the original [ChromBPNet repository wiki](https://github.com/kundajelab/chrombpnet/wiki/Bias-model-training). It is recommended to also look through their wiki page as well as this one when generating and evaluating a model. 
 
