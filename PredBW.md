@@ -84,3 +84,6 @@ ${cell_type}_predicted_chrombpnet.bed                # BED file with filtered re
 ${cell_type}_predicted_chrombpnet_nobias_preds.bw    # BED file with filtered regions the predictions were generated from
 ```
 > **Note**: All `.bed` output files contain the same information, which is the same regions defined in the `peaks_file` input. 
+
+
+Downstream analyses of the output predictions can be found in `Downstream_Analyses/contribution_score_analysis`.
