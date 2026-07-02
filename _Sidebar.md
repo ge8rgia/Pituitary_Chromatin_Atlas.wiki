@@ -7,3 +7,6 @@
   - [MergeTotal](MergeTotal)
   - [PreprocessPeaks](PreprocessPeaks)
 * [Model training](Model-training)
+  - [Tn5bias](Tn5bias)
+  - [ChromBPNet](ChromBPNet)
+* [Data generation](Data-generation)
