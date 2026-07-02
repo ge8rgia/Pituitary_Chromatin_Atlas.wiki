@@ -50,6 +50,7 @@ Motifs used throughout the analysis are available in the `metadata` directory of
 
 
 ## Output format
+All output files will be found in `~/ChromBPNet/outputs/$cohort/$cell_type/marginal_footprints/` or `/marginal_footprints_clusters/` depending on the above function used.
 ```{bash}
 {cell}_{batch_id}_footprints.h5   # File format including all motif sequence predicted footprint profiles
 *.png                             # PNG images of the marginal footprints generated
