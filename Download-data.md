@@ -64,7 +64,7 @@ Within this research:
 
 If no peak file is provided, one can be computed using the following command:
 ```{bash}
-macs2 callpeak -t fragment_file.tsv -f BED -g mm -p 0.01 --nomodel --shift -75 --extsize 150 --name fragment_file --outdir .
+macs3 callpeak -t fragment_file.tsv -f BED -g mm -p 0.01 --nomodel --shift -75 --extsize 150 --name fragment_file --outdir .
 ```
 
 Fragment files and peak regions should be stored in a separate directory to the `~/genome` one previously generated.
