@@ -27,7 +27,7 @@ All output files will be found in `~/ChromBPNet/outputs/$cohort/$cell_type/tf_mo
 ```{bash}
 modisco_report_{condition}\      
 	*.png                     # Images of high contribution motifs identified and associated with a known database motif
-        motifs.html               # HTML document with all identified high contribution seqlets and 
+        motifs.html               # HTML document with all identified high contribution seqlets
         trimmed_logos\            # Images of trimmed high contribution sequences identified 
 modisco_results_{condition}.h5    # File including all seqlet information identified by the TF-MoDISco algorithm
 ```
