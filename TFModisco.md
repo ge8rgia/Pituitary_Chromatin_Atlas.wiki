@@ -25,11 +25,11 @@ n_seqlets           # Number of seqlets used in the analysis (e.g., 100000) - Se
 ## Output format
 All output files will be found in `~/ChromBPNet/outputs/$cohort/$cell_type/tf_modisco/`
 ```{bash}
-modisco_report_{condition}\      
+{condition}_{n_seqlets}_modisco_report\      
 	*.png                     # Images of high contribution motifs identified and associated with a known database motif
         motifs.html               # HTML document with all identified high contribution seqlets
         trimmed_logos\            # Images of trimmed high contribution sequences identified 
-modisco_results_{condition}.h5    # File including all seqlet information identified by the TF-MoDISco algorithm
+{condition}_{n_seqlets}_modisco_results.h5    # File including all seqlet information identified by the TF-MoDISco algorithm
 ```
 Downstream analyses of the TFModisco results and explanation of the file contents can be found in `Downstream_analyses/motif_analysis`.
 
